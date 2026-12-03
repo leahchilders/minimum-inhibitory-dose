@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository as below."
+title: "Code accompanying \"The minimum inhibitory dose (MID): a dynamic alternative to the minimum inhibitory concentration (MIC) for guiding antibiotic treatment\""
+authors:
+  - family-names: Childers
+    given-names: Leah
+  - family-names: Abel
+    given-names: Sören
+  - family-names: Børud
+    given-names: Bente
+  - family-names: Abel zur Wiesch
+    given-names: Pia
+  - family-names: Conway
+    given-names: Jessica M.
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/leahchilders/minimum-inhibitory-dose"
+preferred-citation:
+  type: article
+  title: "The minimum inhibitory dose (MID): a dynamic alternative to the minimum inhibitory concentration (MIC) for guiding antibiotic treatment"
+  authors:
+    - family-names: Childers
+      given-names: Leah
+    - family-names: Abel
+      given-names: Sören
+    - family-names: Børud
+      given-names: Bente
+    - family-names: Abel zur Wiesch
+      given-names: Pia
+    - family-names: Conway
+      given-names: Jessica M.
+  status: submitted
+  year: 2026
