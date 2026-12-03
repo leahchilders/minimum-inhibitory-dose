@@ -4,9 +4,11 @@
 
 ### Citation
 
-If you use this code, please cite:
+If you use this code, please cite the paper:
 
 Childers L, Abel S, Børud B, Abel zur Wiesch P, Conway JM. The minimum inhibitory dose (MID): a dynamic alternative to the minimum inhibitory concentration (MIC) for guiding antibiotic treatment. *bioRxiv*. 2026. doi:[to be added].
+
+Zenodo doi: `10.5281/zenodo.24795045`
 
 ### Contents
 
