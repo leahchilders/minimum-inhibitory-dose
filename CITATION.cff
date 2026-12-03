@@ -13,9 +13,7 @@ authors:
   - family-names: Conway
     given-names: Jessica M.
 version: 1.0.0
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 repository-code: "https://github.com/leahchilders/minimum-inhibitory-dose"
 preferred-citation:
   type: article
